@@ -1,4 +1,4 @@
-# The ERESI standard library : libstderesi
+## The ERESI standard library : libstderesi
 
 The ERESI standard library is a high level component grouping primitives based on top of lower-level libraries of the ERESI project. These primitives are bound to commands of the ERESI language. The main features of the ERESI standard library are :
 
