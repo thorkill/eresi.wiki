@@ -21,7 +21,7 @@ Here are the main programs that compose the ERESI framework:
 * [[kernsh|TheKernelShell]]: An interactive and scriptable runtime kernel instrumentation tool for live code injection, modification and redirection.
 * [[e2dbg|TheEmbeddedELFDebugger]] : An interactive and scriptable high-performance process debugger that works without standard OS debug API (without ptrace).
 * [[etrace|TheEmbeddedELFtracer]] : A scriptable runtime process tracer working at full frequency of execution without generating traps.
-* [[kedbg|Kedbg]]: An interactive and scriptable OS-wide debugger interfaced with the GDB server, __VMware__, __Qemu__, __Boches__ and __OpenOCD__ (JTAG) via the GDB serial protocol.
+* [[kedbg|Kedbg]]: An interactive and scriptable OS-wide debugger interfaced with the GDB server, __VMware__, __Qemu__, __Boches__ and __OpenOCD__ ([[JTAG|JTAG]]) via the GDB serial protocol.
 * [[Evarista|Evarista]]: A work-in-progress static binary program transformer entirely implemented in the ERESI language.
 
 Beside those top-level components, ERESI contains various libraries that can be used from one of the previously mentioned tools, or in a standalone third-party program:
@@ -45,7 +45,7 @@ Download the entire source code repository using git :
 $> git clone https://github.com/thorkill/eresi
 ```
 
-You can read [[technical articles|EresiArticles]] if you are interested in the internals of ERESI.
+You can read [[technical articles|EresiArticles]] if you are interested in the internals of ERESI. A list of [[all technical reports|EresiReports]] is also available.
 
 Find more resources and API reference for each component on their individual page in the top-level menu.
 
