@@ -12,8 +12,7 @@ The ERESI Reverse Engineering Software Interface is a multi-architecture binary 
 * Inject or debug code that runs without executable data segment (PaX, Openwall, etc)
 * Prone modularity and reuse of code.
 
-***Want to help? See the <a href=http://www.eresi-project.org/wiki/Community>features in progress</a>***
-Contact: team@eresi-project.org
+***Want to help? See the [[features in progress|Community]]*** or [[contact us!|EresiTeamContact]]
 
 Here are the main programs that compose the ERESI framework:
 
